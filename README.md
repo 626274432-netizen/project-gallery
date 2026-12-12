@@ -1,6 +1,6 @@
-# 应用项目展厅
+# 宁夏AIGC
 
-[打开在线展厅](https://626274432-netizen.github.io/project-gallery/)
+[宁夏AIGC](https://626274432-netizen.github.io/project-gallery/)
 
 - [牛牛电气系统](https://626274432-netizen.github.io/)
 - [一方财务系统](https://626274432-netizen.github.io/yifang-finance/)
